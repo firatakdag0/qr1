@@ -1,8 +1,8 @@
 # PDF İşleme
-PyMuPDF==1.23.8
-# QR Kod Okuma (zbar kütüphanesini kullanır)
-pyzbar==0.1.9
-# Görüntü İşleme
-Pillow==10.2.0
+PyMuPDF
+# QR Kod Okuma ve Görüntü İşleme
+opencv-python
+numpy
+Pillow
 # Modern Masaüstü Arayüzü
-customtkinter==5.2.2
+customtkinter
